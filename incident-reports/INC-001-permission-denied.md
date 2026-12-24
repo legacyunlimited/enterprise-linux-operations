@@ -182,6 +182,25 @@ deployment automation revision.
   filesystem permission problems.
 - Least-privilege permissions should be maintained.
 
+## Preventive Remediation Validation
+
+Date: December 24, 2026
+
+The deployment automation script was updated to
+prevent recurrence of the filesystem permission
+incident.
+
+The revised script:
+
+- Downloads website content from GitHub.
+- Validates the expected HTML content.
+- Deploys the website with root ownership.
+- Explicitly assigns file permissions of 644.
+- Validates the Nginx configuration.
+- Verifies service availability.
+- Verifies the HTTP response and website content.
+- Removes temporary files upon script exit.
+
 ## Final Status
 
 The incident was resolved and website functionality
