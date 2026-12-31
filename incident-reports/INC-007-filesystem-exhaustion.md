@@ -167,15 +167,32 @@ before retrying the health.log write.
   separate operations.
 - tmpfs uses memory-backed storage.
 
+
+## Final Recovery Verification
+
+Recovery was verified on December 24, 2026,
+at 11:26:21 UTC.
+
+- Filesystem utilization: 22%
+- Available capacity: approximately 50 MiB
+- Inode utilization: 1%
+- health.log logical size: 25 bytes
+- health.log allocated space: 4 KiB
+- Previously failed write operation: successful
+- Nginx service: active
+- HTTP response: 200 OK
+
 ## Final Status
 
 Filesystem capacity was recovered and
 successful write operations were restored.
 
-Nginx remained operational during the
+Nginx remained operational during all
 recorded application checks.
 
-Final laboratory unmount and cleanup
-remain to be verified.
+Manual unmount and cleanup were not
+verified before the last recorded session.
+
+No production systems were affected.
 
 No production systems were affected.
